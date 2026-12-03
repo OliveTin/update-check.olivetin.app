@@ -1,6 +1,6 @@
 {
     "apiVersion": 2,
-    "latest": "3000.23.0",
+    "latest": "3000.24.0",
     "history": {
         "2021-11-06": "security"
     },
@@ -13,11 +13,11 @@
         }
     },
     "latest-2k": "2025.11.25",
-    "latest-3k": "3000.23.0",
+    "latest-3k": "3000.24.0",
     "latest-2k-download-baseurl": "https://github.com/OliveTin/OliveTin/releases/download/2025.11.25/",
-    "latest-3k-download-baseurl": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/",
+    "latest-3k-download-baseurl": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/",
     "latest-2k-release-url": "https://github.com/OliveTin/OliveTin/releases/2025.11.25/",
-    "latest-3k-release-url": "https://github.com/OliveTin/OliveTin/releases/3000.23.0/",
+    "latest-3k-release-url": "https://github.com/OliveTin/OliveTin/releases/3000.24.0/",
     "latest-2k-packages": {
         "checksums.txt": {
             "download_url": "https://github.com/OliveTin/OliveTin/releases/download/2025.11.25/checksums.txt"
@@ -153,139 +153,139 @@
     },
     "latest-3k-packages": {
         "checksums.txt": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/checksums.txt"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/checksums.txt"
         },
-        "OliveTin-3000.23.0-sbom.cdx.json": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin-3000.23.0-sbom.cdx.json",
-            "checksum": "1ee6cd7a4efaaeaff9d297b4031e70de7c842f2a30246883c41656dd50450d8b"
+        "OliveTin-3000.24.0-sbom.cdx.json": {
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin-3000.24.0-sbom.cdx.json",
+            "checksum": "01756befda94c549aed3852ce0a6d542e8008ac6da6c0d14609e9e2256245019"
         },
-        "OliveTin-3000.23.0-sbom.spdx.json": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin-3000.23.0-sbom.spdx.json",
-            "checksum": "cccc31ac50c9bb88fa3d2d9e4749ee8aa5a81f749ec21e8335aeecd76d31d8d8"
+        "OliveTin-3000.24.0-sbom.spdx.json": {
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin-3000.24.0-sbom.spdx.json",
+            "checksum": "6dca0fa891e97fea7f45631f575cccb5916a6b8e2c98dda4a03c3da7058c4fba"
         },
         "OliveTin-freebsd-amd64.tar.gz": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin-freebsd-amd64.tar.gz",
-            "checksum": "9b78be9da3cd48f3245a45ae6da5325e78fc5f46e7a5b2a30f24bb77362bc1fe"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin-freebsd-amd64.tar.gz",
+            "checksum": "b42ee34a768d7350552c0bf1509f3a27ef958f4f64f8c8ff8ce3408cab26529e"
         },
         "OliveTin-freebsd-arm5.tar.gz": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin-freebsd-arm5.tar.gz",
-            "checksum": "8702588545de8ed12bdf3d4769be1caa4294771675adf7a8b9fd22bf31688050"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin-freebsd-arm5.tar.gz",
+            "checksum": "81fb21837d391374767fe1d38553d98b0b4daf257cce5052b8b5632e285f7439"
         },
         "OliveTin-freebsd-arm6.tar.gz": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin-freebsd-arm6.tar.gz",
-            "checksum": "bd07e99ac29928b32500354b0d038a58002d22ffd7bbf64eb93078f9bc0a0e5c"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin-freebsd-arm6.tar.gz",
+            "checksum": "1f372e054a06e901d11245e9cd48ef948e758f3beab7467cfd46156dd4227826"
         },
         "OliveTin-freebsd-arm64.tar.gz": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin-freebsd-arm64.tar.gz",
-            "checksum": "0c6f1f8414b6e11ce662a1cb75714d2f4d7efba8de0dba326cb12d60bfcdbb6e"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin-freebsd-arm64.tar.gz",
+            "checksum": "bf8685076f2a4eb5fca26914e2b4d848dbaf4553b506c7bf43dece3ddf3fed7b"
         },
         "OliveTin-freebsd-arm7.tar.gz": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin-freebsd-arm7.tar.gz",
-            "checksum": "e320d33c6afaf80a84b6ac7cab51f02426c55b23f17e5e8b1da25387bf0872c4"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin-freebsd-arm7.tar.gz",
+            "checksum": "c8a662e50a9cbd5d7632cee018e2a6465b39fb10ef53b1995bf716342b5da049"
         },
         "OliveTin-linux-amd64.tar.gz": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin-linux-amd64.tar.gz",
-            "checksum": "b935d9ddbeea82dd3cbf0612b95bde98b3638b73342083e2c73b6ca1f271032d"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin-linux-amd64.tar.gz",
+            "checksum": "dd2d9f9dbdbdf8d949a37f1525815b1e5edbb71554cbc112297aa355fae33425"
         },
         "OliveTin-linux-arm5.tar.gz": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin-linux-arm5.tar.gz",
-            "checksum": "b71ddac6ef7c818651b5d8e6096eb992ea1856cc5f99a9e6871a6d29d8f70a70"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin-linux-arm5.tar.gz",
+            "checksum": "40daabcb55025c71b204475452e72c5ab9e2882157729a706c7de79e55b90834"
         },
         "OliveTin-linux-arm6.tar.gz": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin-linux-arm6.tar.gz",
-            "checksum": "f9a9a9394e454cd21ce0b2a0a885175d9b8508b34562710c1dd7a01ed32abc93"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin-linux-arm6.tar.gz",
+            "checksum": "79466c63141af2d5796e7e1a6ba97803356b05ad27a55714306fe742d56838d8"
         },
         "OliveTin-linux-arm64.tar.gz": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin-linux-arm64.tar.gz",
-            "checksum": "b8e66a7b9d04b63df50e78b55610463b6075e9cc09922c065b7f68ae232b7fe7"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin-linux-arm64.tar.gz",
+            "checksum": "ea36613774f66dd900bfcafba4d3d8d0494c9a02aa3a4a31fb1bc2c8dfae223d"
         },
         "OliveTin-linux-arm7.tar.gz": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin-linux-arm7.tar.gz",
-            "checksum": "aed7edb5d78b104daba8f85a2fb42280cc2a7832289d08cb77d89bf6408875bd"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin-linux-arm7.tar.gz",
+            "checksum": "de8915afd08617f77486164d4a7ea73a576aca712e22163bcccff0139bcd5a9c"
         },
         "OliveTin-linux-riscv64.tar.gz": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin-linux-riscv64.tar.gz",
-            "checksum": "b0e3cb8ebe4373e2adc9cbfd10992ed6c77fea5918268a94cdc0a552b8a64b0d"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin-linux-riscv64.tar.gz",
+            "checksum": "b82d1e22d94cbfba70c8f188df9b26195f78e0de54ebaff95902dc7d2aca08cc"
         },
         "OliveTin-windows-amd64.msi": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin-windows-amd64.msi",
-            "checksum": "7ec3bfd863f47e202d3cb24a4833da3e7ad6b16435eaab2b661278da6ef1bb5a"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin-windows-amd64.msi",
+            "checksum": "9685fa1f0c82d674d2682d0cb7dd85a26f75264edb5108b15e65a43cff69f8ab"
         },
         "OliveTin-windows-amd64.zip": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin-windows-amd64.zip",
-            "checksum": "2f5706b3a7bbe86ab05496d54f72f4fccdcb6abac35ea18f450389456fab13d3"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin-windows-amd64.zip",
+            "checksum": "ded08dfbb5af9b8e7ff657279458b3fb88548a9f0e142b59d5240179d6728d1c"
         },
         "OliveTin_linux_amd64.apk": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_amd64.apk",
-            "checksum": "6a842af13a0fbb7526f062d4e395b540bc224758a1c6129521e075626950b206"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_amd64.apk",
+            "checksum": "bdbae59af884dcd3f4b9bb92bf3f11573f4c72f347fcb075b10f15a958c0e9e0"
         },
         "OliveTin_linux_amd64.deb": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_amd64.deb",
-            "checksum": "a5d791700d8201f11031ca380dc78a5afd0c738843034c52b203fb5c9280ac21"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_amd64.deb",
+            "checksum": "0d40b7e20b2c4e5dbc259bff84129aa76359dbe98f3fa3a96ff7ba076759712f"
         },
         "OliveTin_linux_amd64.rpm": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_amd64.rpm",
-            "checksum": "9afda6e19133f426370686428cfcd25cf27b7625e673c0c78b6a614186d402ba"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_amd64.rpm",
+            "checksum": "1b031a8ab847d4f1c23b3791586a63225ed263d56c6b98da04423dcb4eb9e703"
         },
         "OliveTin_linux_arm64.apk": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_arm64.apk",
-            "checksum": "85fd0366c6a8ee1f1864fe554ab1523ff96c260600bd6a9338182c7cbfcd2667"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_arm64.apk",
+            "checksum": "8b025cdf929b4a260cd31b39c7cb108949edb6eb85e133fd650b5c29429dda0b"
         },
         "OliveTin_linux_arm64.deb": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_arm64.deb",
-            "checksum": "9c19367a2d21f768cd5fb75181ab66b1abc42a72141db6784486c1a874a14df9"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_arm64.deb",
+            "checksum": "bc0fea6478f4af865ab0fd77a072a60ec4faa546978593524fe54ce720a52eca"
         },
         "OliveTin_linux_arm64.rpm": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_arm64.rpm",
-            "checksum": "1f23938fa91e253fded8a08877f60979a450fb7a364fdba44d63459fc329e000"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_arm64.rpm",
+            "checksum": "902267f0cbd935a49ef949f597c43ccd31da673178a5302b702c988d433ba398"
         },
         "OliveTin_linux_armv5.apk": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_armv5.apk",
-            "checksum": "a69ee2c27b2dc806a2b2574d7ddd9bb4b34d99736dc9fa13828094f5f37630f7"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_armv5.apk",
+            "checksum": "9c71dc64033d5f019a74119c722be4f2e1efeacf19f0d3b6fe4f83a6cee8e404"
         },
         "OliveTin_linux_armv5.deb": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_armv5.deb",
-            "checksum": "8a8ecd45f6b34c911edb15ab21ed6928a7b515fc38ded76c2ac35fc21a56148c"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_armv5.deb",
+            "checksum": "d194537e60e9c248a890fbe1d19541afe5b2ed6c3c0e9a162d58ecf8ec8a211d"
         },
         "OliveTin_linux_armv5.rpm": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_armv5.rpm",
-            "checksum": "429ffc9bb384400f2c8524e1610fb83819cbb97b4a120fe1b7ea1d3ed122b6f4"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_armv5.rpm",
+            "checksum": "58f6c8c2096d9cd16342e1882940a916efa4485d023967e5d44ca555e3266017"
         },
         "OliveTin_linux_armv6.apk": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_armv6.apk",
-            "checksum": "fc3cd92a5b9981623af53e029d4605b212c49238616305229ed3e6bf7e2f1607"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_armv6.apk",
+            "checksum": "8914537e1d6f565a986cdbdd43a282696adaca51bb29d4ab49d7378129b3de46"
         },
         "OliveTin_linux_armv6.deb": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_armv6.deb",
-            "checksum": "e714dd981c9f273b887af696221a592565470a6096bd98aafcef3f7e621ec5d0"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_armv6.deb",
+            "checksum": "8d0a1b236685457082a157a8251a930be1898d251a841c6966c049e168c850d5"
         },
         "OliveTin_linux_armv6.rpm": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_armv6.rpm",
-            "checksum": "86b99ddb3e2cafe5226c9da1607c7bb5dd061daf3e2e7351e4c9316bc9c9342c"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_armv6.rpm",
+            "checksum": "0f4eba3d40d079e54ac371b52bfbdfeaf80b50d9dd3766415d9907b5d8d78656"
         },
         "OliveTin_linux_armv7.apk": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_armv7.apk",
-            "checksum": "3cdb60dd42f95b565ac587224098f4e7bee31eec50745005e9741f7bdf57c5ee"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_armv7.apk",
+            "checksum": "70e60f91f37287fc5438b711e74802b0bd5aea77366066cb9f449683b2d6d317"
         },
         "OliveTin_linux_armv7.deb": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_armv7.deb",
-            "checksum": "c4e0b87c65d5788d4b613da6c7f83d2573c4607814b340c0ca3284d5e542523a"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_armv7.deb",
+            "checksum": "72028cf31e2cdde81b0f696bc4831c737e35a17148493d69f31695c16516554e"
         },
         "OliveTin_linux_armv7.rpm": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_armv7.rpm",
-            "checksum": "32fb5df84de0f72de77af3415a20b51eae2129ca16cd43a00d653aa1da57d57d"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_armv7.rpm",
+            "checksum": "d9a52d1881d0df30d52606477a1049930324be6372e168e03d3d91e9b91f5afa"
         },
         "OliveTin_linux_riscv64.apk": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_riscv64.apk",
-            "checksum": "eb8eaab8e76e422b8727f3a07bd865e77d8adb5baae88ea0beea134cd522ecdf"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_riscv64.apk",
+            "checksum": "68d83162ce6f1f145a592c4237fe496e63a011f8008b878704b17f01c181a724"
         },
         "OliveTin_linux_riscv64.deb": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_riscv64.deb",
-            "checksum": "0b63f6c722e40a9086b014005fc5985616f3c360da90734c6f60909d8bbfe1d4"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_riscv64.deb",
+            "checksum": "a25399eaec8dccc5a4d5f8c200a7faa7b788ef06fc72e25a392981886209a9ca"
         },
         "OliveTin_linux_riscv64.rpm": {
-            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.23.0/OliveTin_linux_riscv64.rpm",
-            "checksum": "97d87f937cf6396a0636b9048323825b3060b9afb08434fb9411790aa068abf5"
+            "download_url": "https://github.com/OliveTin/OliveTin/releases/download/3000.24.0/OliveTin_linux_riscv64.rpm",
+            "checksum": "ef2a2cd7d29e32e64471baac0596bb4e71620f54611f4ca135774f15ddf68cc0"
         }
     }
 }
